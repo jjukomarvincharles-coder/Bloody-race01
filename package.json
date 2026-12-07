@@ -1,0 +1,1 @@
+{"name":"bloody-race","version":"2.0.0","private":true,"description":"Bloody Race - Android build","scripts":{"sync":"cap sync android","apk":"bash build-apk.sh"},"dependencies":{"@capacitor/android":"^6.1.2","@capacitor/core":"^6.1.2"},"devDependencies":{"@capacitor/assets":"^3.0.5","@capacitor/cli":"^6.1.2"}}
